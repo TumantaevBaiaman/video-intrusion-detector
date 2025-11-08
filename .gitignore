@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Models / Weights
+*.pt
+
+# Runtime data
+runs/
+outputs/
+cache/
+
+# files
+test.py
+data/*
