@@ -25,5 +25,9 @@ outputs/
 cache/
 
 # files
+.env
 test.py
-data/*
+data/*.mp4
+data/*.avi
+data/*.mov
+data/*.mkv
